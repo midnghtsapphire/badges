@@ -14,3 +14,11 @@
 - **Council:** Kimi (moonshotai/kimi-k3.2-flash), Claude (anthropic/claude-haiku-5.5), GPT (openai/gpt-6-luna), Gemini (google/gemini-3.1-flash-lite), DeepSeek (deepseek/deepseek-v4.1-flash-1214), Grok (x-ai/grok-4.20). Seven calls, total $0.0121. Details in `Library/council-notes.md`.
 - **Sources:** contest drafts in the contest pack folder; public contest repositories; DEV API for the OpenClaw post; ORCID public API; Zenodo API. Listed in `Library/README.md`.
 - **Open / handoff:** Hugging Face Space publish waits on a Hugging Face sign-in for @LivingAloha. Public visibility of this repository and GitHub Pages wait on Audrey's yes. Bot and agent badges: `Library/badges/` in the standards repository did not exist yet on 2026-12-29; link them when published.
+
+## 2026-12-29 09:50 MT — Vesuvius statuses corrected; repository made public
+
+- **Requested by:** Audrey Walter-Evans, 2026-12-29 9:14 AM MT ("put all contests public").
+- **Change:** `badges.json` statuses for `vesuvius-monthly-progress` (Submitted 2026-12-28; email receipt for the December 2026 Progress Prizes form at 4:52 PM MT) and `vesuvius-3d-ink` (Submitted 2026-12-29; Google Form showed "Your response has been recorded."). Rebuilt with `build.py`; regenerated `index.html`, `SNIPPETS.md` and four Vesuvius SVGs.
+- **Supersedes:** the earlier decision above to show the Vesuvius Monthly entry as In progress, which was based on a draft file written before submission.
+- **Visibility:** repository set to public and GitHub Pages enabled from `main` so the showcase has a live preview. Hugging Face Space still waits on a sign-in for @LivingAloha.
+- **Files:** `badges.json`, `index.html`, `SNIPPETS.md`, `badges/contest/vesuvius-*.svg`, `badges/shields/contest-vesuvius-*.svg`, `CHANGELOG.md`, `LEDGER.md` (modified). Nothing deleted.

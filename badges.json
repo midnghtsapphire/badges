@@ -1,27 +1,325 @@
 {
   "as_of": "2026-12-29",
   "contests": [
-    {"id": "openclaw-round-2", "contest": "OpenClaw Challenge, Round 2", "entry": "MindMappr: an OpenClaw agent that answers from your own notes", "status": "submitted", "date_label": "Submitted", "date": "2026-12-20", "date_text": "Dec 20, 2026", "deadline": "Round 2 closed Dec 24, 2026, 12:59 AM MT", "link": "https://dev.to/midnghtsapphire/mindmappr-an-openclaw-agent-that-answers-from-your-own-notes-and-works-through-github-tasks-step-3flj", "link_label": "DEV post (tagged #openclawchallenge)", "note": "Published DEV post checked live on Dec 29, 2026. No result is claimed."},
-    {"id": "vesuvius-monthly-progress", "contest": "Vesuvius Challenge, December 2026 Monthly Progress Prize", "entry": "Surface Snap: surface snapping for PHerc0139 segment meshes", "status": "in progress", "date_label": "Repo published", "date": "2026-12-28", "date_text": "Dec 28, 2026", "deadline": "Due Jan 1, 2027, 12:59 AM MT", "link": "https://github.com/midnghtsapphire/vesuvius-surface-snap", "link_label": "Public repo", "note": "The public repo is up. The submission draft on file says the form answers are ready but not yet submitted, and no submission confirmation was found."},
-    {"id": "vesuvius-3d-ink", "contest": "Vesuvius Challenge, 3D Ink Detection Prize", "entry": "Ink3D-SheetNet: segment-free 3D ink detection", "status": "in progress", "date_label": "Repo published", "date": "2026-12-28", "date_text": "Dec 28, 2026", "deadline": "Due Jan 11, 2027, 12:59 AM MT", "link": "https://github.com/midnghtsapphire/vesuvius-3d-ink", "link_label": "Public repo", "note": "GPU retraining results were published to the repo on Dec 29, 2026. Not yet submitted."},
-    {"id": "open-agentic-web", "contest": "Open Agentic Web Challenge", "entry": "Notes Desk: an open agentic website", "status": "in progress", "date_label": "Repo published", "date": "2026-12-28", "date_text": "Dec 28, 2026", "deadline": "Due Jan 11, 2027, 9:00 AM MT", "link": "https://github.com/midnghtsapphire/notes-desk", "link_label": "Public repo", "note": "Site is live at midnghtsapphire.github.io/notes-desk. The Devpost form is not submitted yet."},
-    {"id": "aws-amplify-your-ideas", "contest": "AWS Amplify: Build Your Ideas", "entry": "One Thing Now: a calm brain-dump planner on AWS Amplify", "status": "in progress", "date_label": "Repo published", "date": "2026-12-28", "date_text": "Dec 28, 2026", "deadline": "Due Jan 16, 2027, 12:59 AM MT", "link": "https://github.com/midnghtsapphire/one-thing-now", "link_label": "Public repo", "note": "Built and tested. Not yet deployed or submitted."},
-    {"id": "contextcon", "contest": "ContextCon: Remember Everything", "entry": "MindMappr Remembers: agents with shared memory on Meko", "status": "in progress", "date_label": "Repo published", "date": "2026-12-28", "date_text": "Dec 28, 2026", "deadline": "Due Jan 17, 2027, 10:30 AM MT", "link": "https://github.com/midnghtsapphire/mindmappr-remembers", "link_label": "Public repo", "note": "Submission draft and presentation prepared. Not submitted yet."},
-    {"id": "visionpsy", "contest": "VisionPsy Hackathon: Build Agents That See", "entry": "See For Me: a low-vision reading assistant on QVAC VisionPsy2", "status": "upcoming", "date_label": "Repo published", "date": "2026-12-28", "date_text": "Dec 28, 2026", "deadline": "Submissions open Jan 11, 2027, 5:00 AM MT and close Jan 17, 2027, 9:00 AM MT", "link": "https://github.com/midnghtsapphire/see-for-me", "link_label": "Public repo", "note": "Prototype is public. The submission window has not opened yet."},
-    {"id": "twilio-voice-ai", "contest": "Twilio Voice AI Hackathon", "entry": "ClearLine: accessible voice intake on Twilio ConversationRelay", "status": "in progress", "date_label": "Repo published", "date": "2026-12-28", "date_text": "Dec 28, 2026", "deadline": "Due Jan 25, 2027, 6:00 PM MT", "link": "https://github.com/midnghtsapphire/clearline-intake", "link_label": "Public repo", "note": "Devpost draft prepared. Not registered or submitted yet."},
-    {"id": "nebius-ai-builder", "contest": "Nebius AI Builder Hackathon", "entry": "Hearth: a personal open-model AI studio on Nebius Token Factory", "status": "in progress", "date_label": "Repo published", "date": "2026-12-28", "date_text": "Dec 28, 2026", "deadline": "Due Mar 11, 2027, 1:00 PM MT", "link": "https://github.com/midnghtsapphire/hearth-open-studio", "link_label": "Public repo", "note": "Devpost draft prepared. Not submitted yet."},
-    {"id": "w4a-2027", "contest": "W4A 2027 Accessibility Challenge", "entry": "Linear A Universal Tester: an accessible web demo for testing a Linear A hypothesis", "status": "in progress", "date_label": "Repo published", "date": "2026-12-28", "date_text": "Dec 28, 2026", "deadline": "Due Mar 19, 2027 (Anywhere on Earth)", "link": "https://github.com/midnghtsapphire/linear-a-universal-tester", "link_label": "Public repo", "note": "Demo is live and the abstract is drafted. Not submitted yet; submission is by email."}
+    {
+      "id": "openclaw-round-2",
+      "contest": "OpenClaw Challenge, Round 2",
+      "entry": "MindMappr: an OpenClaw agent that answers from your own notes",
+      "status": "submitted",
+      "date_label": "Submitted",
+      "date": "2026-12-20",
+      "date_text": "Dec 20, 2026",
+      "deadline": "Round 2 closed Dec 24, 2026, 12:59 AM MT",
+      "link": "https://dev.to/midnghtsapphire/mindmappr-an-openclaw-agent-that-answers-from-your-own-notes-and-works-through-github-tasks-step-3flj",
+      "link_label": "DEV post (tagged #openclawchallenge)",
+      "note": "Published DEV post checked live on Dec 29, 2026. No result is claimed."
+    },
+    {
+      "id": "vesuvius-monthly-progress",
+      "contest": "Vesuvius Challenge, December 2026 Monthly Progress Prize",
+      "entry": "Surface Snap: surface snapping for PHerc0139 segment meshes",
+      "status": "submitted",
+      "date_label": "Submitted",
+      "date": "2026-12-28",
+      "date_text": "Dec 28, 2026",
+      "deadline": "Due Jan 1, 2027, 12:59 AM MT",
+      "link": "https://github.com/midnghtsapphire/vesuvius-surface-snap",
+      "link_label": "Public repo",
+      "note": "Submitted Dec 28, 2026; submission confirmation received by email."
+    },
+    {
+      "id": "vesuvius-3d-ink",
+      "contest": "Vesuvius Challenge, 3D Ink Detection Prize",
+      "entry": "Ink3D-SheetNet: segment-free 3D ink detection",
+      "status": "submitted",
+      "date_label": "Submitted",
+      "date": "2026-12-29",
+      "date_text": "Dec 29, 2026",
+      "deadline": "Due Jan 11, 2027, 12:59 AM MT",
+      "link": "https://github.com/midnghtsapphire/vesuvius-3d-ink",
+      "link_label": "Public repo",
+      "note": "Submitted Dec 29, 2026 after GPU retraining; the form confirmed the response was recorded."
+    },
+    {
+      "id": "open-agentic-web",
+      "contest": "Open Agentic Web Challenge",
+      "entry": "Notes Desk: an open agentic website",
+      "status": "in progress",
+      "date_label": "Repo published",
+      "date": "2026-12-28",
+      "date_text": "Dec 28, 2026",
+      "deadline": "Due Jan 11, 2027, 9:00 AM MT",
+      "link": "https://github.com/midnghtsapphire/notes-desk",
+      "link_label": "Public repo",
+      "note": "Site is live at midnghtsapphire.github.io/notes-desk. The Devpost form is not submitted yet."
+    },
+    {
+      "id": "aws-amplify-your-ideas",
+      "contest": "AWS Amplify: Build Your Ideas",
+      "entry": "One Thing Now: a calm brain-dump planner on AWS Amplify",
+      "status": "in progress",
+      "date_label": "Repo published",
+      "date": "2026-12-28",
+      "date_text": "Dec 28, 2026",
+      "deadline": "Due Jan 16, 2027, 12:59 AM MT",
+      "link": "https://github.com/midnghtsapphire/one-thing-now",
+      "link_label": "Public repo",
+      "note": "Built and tested. Not yet deployed or submitted."
+    },
+    {
+      "id": "contextcon",
+      "contest": "ContextCon: Remember Everything",
+      "entry": "MindMappr Remembers: agents with shared memory on Meko",
+      "status": "in progress",
+      "date_label": "Repo published",
+      "date": "2026-12-28",
+      "date_text": "Dec 28, 2026",
+      "deadline": "Due Jan 17, 2027, 10:30 AM MT",
+      "link": "https://github.com/midnghtsapphire/mindmappr-remembers",
+      "link_label": "Public repo",
+      "note": "Submission draft and presentation prepared. Not submitted yet."
+    },
+    {
+      "id": "visionpsy",
+      "contest": "VisionPsy Hackathon: Build Agents That See",
+      "entry": "See For Me: a low-vision reading assistant on QVAC VisionPsy2",
+      "status": "upcoming",
+      "date_label": "Repo published",
+      "date": "2026-12-28",
+      "date_text": "Dec 28, 2026",
+      "deadline": "Submissions open Jan 11, 2027, 5:00 AM MT and close Jan 17, 2027, 9:00 AM MT",
+      "link": "https://github.com/midnghtsapphire/see-for-me",
+      "link_label": "Public repo",
+      "note": "Prototype is public. The submission window has not opened yet."
+    },
+    {
+      "id": "twilio-voice-ai",
+      "contest": "Twilio Voice AI Hackathon",
+      "entry": "ClearLine: accessible voice intake on Twilio ConversationRelay",
+      "status": "in progress",
+      "date_label": "Repo published",
+      "date": "2026-12-28",
+      "date_text": "Dec 28, 2026",
+      "deadline": "Due Jan 25, 2027, 6:00 PM MT",
+      "link": "https://github.com/midnghtsapphire/clearline-intake",
+      "link_label": "Public repo",
+      "note": "Devpost draft prepared. Not registered or submitted yet."
+    },
+    {
+      "id": "nebius-ai-builder",
+      "contest": "Nebius AI Builder Hackathon",
+      "entry": "Hearth: a personal open-model AI studio on Nebius Token Factory",
+      "status": "in progress",
+      "date_label": "Repo published",
+      "date": "2026-12-28",
+      "date_text": "Dec 28, 2026",
+      "deadline": "Due Mar 11, 2027, 1:00 PM MT",
+      "link": "https://github.com/midnghtsapphire/hearth-open-studio",
+      "link_label": "Public repo",
+      "note": "Devpost draft prepared. Not submitted yet."
+    },
+    {
+      "id": "w4a-2027",
+      "contest": "W4A 2027 Accessibility Challenge",
+      "entry": "Linear A Universal Tester: an accessible web demo for testing a Linear A hypothesis",
+      "status": "in progress",
+      "date_label": "Repo published",
+      "date": "2026-12-28",
+      "date_text": "Dec 28, 2026",
+      "deadline": "Due Mar 19, 2027 (Anywhere on Earth)",
+      "link": "https://github.com/midnghtsapphire/linear-a-universal-tester",
+      "link_label": "Public repo",
+      "note": "Demo is live and the abstract is drafted. Not submitted yet; submission is by email."
+    }
   ],
   "trust": [
-    {"id": "open-source-licenses", "group": "practice", "name": "Open Source Licenses", "short": "MIT / Apache-2.0 / CC BY 4.0", "basis": "Public record", "criterion": "Every listed contest repo has a LICENSE file at its root. Seven use MIT, See For Me uses Apache-2.0, and Linear A Universal Tester uses CC BY 4.0.", "scope": "The nine contest repos listed on this page", "evidence": [["notes-desk LICENSE (MIT)", "https://github.com/midnghtsapphire/notes-desk/blob/main/LICENSE"], ["see-for-me LICENSE (Apache-2.0)", "https://github.com/midnghtsapphire/see-for-me/blob/main/LICENSE"], ["linear-a-universal-tester LICENSE (CC BY 4.0)", "https://github.com/midnghtsapphire/linear-a-universal-tester/blob/main/LICENSE"]], "checked": "2026-12-29", "limits": "Shows that license files are published. It is not a legal review."},
-    {"id": "wcag-aaa-automated-checks", "group": "practice", "name": "WCAG AAA Automated Checks", "short": "0 violations (automated)", "basis": "Automated check", "criterion": "axe-core 4.14.1 found 0 violations of WCAG 2.x A, AA and AAA rules in nine states of the page, and pa11y 10.0.0 at WCAG2AAA found 0 errors and 0 warnings. 24 of 24 scripted browser checks passed.", "scope": "Linear A Universal Tester demo only", "evidence": [["Accessibility report", "https://github.com/midnghtsapphire/linear-a-universal-tester/blob/main/Library/accessibility/ACCESSIBILITY_REPORT.md"], ["Live demo", "https://midnghtsapphire.github.io/linear-a-universal-tester/"]], "checked": "2026-12-28", "limits": "Automated checks only. Testing with screen readers, Braille displays, switch devices and disabled users has not been done. This is not a WCAG conformance certification."},
-    {"id": "neurodivergent-friendly-design", "group": "practice", "name": "Neurodivergent-Friendly Design", "short": "Self-attested", "basis": "Self-attested", "criterion": "The project states a design for busy, ADHD and neurodivergent minds: one step at a time, white background with dark text, text size, calm or high-contrast colors, wide spacing, reduced motion and focus mode.", "scope": "One Thing Now", "evidence": [["One Thing Now README, accessibility section", "https://github.com/midnghtsapphire/one-thing-now#readme"]], "checked": "2026-12-29", "limits": "A stated design goal by the maker. No outside review."},
-    {"id": "ledger-and-changelog", "group": "practice", "name": "Ledger and Changelog in Every Repo", "short": "9 of 9 repos", "basis": "Public record", "criterion": "Every listed contest repo has LEDGER.md and CHANGELOG.md at its root, and each change is recorded there.", "scope": "The nine contest repos listed on this page", "evidence": [["notes-desk LEDGER.md", "https://github.com/midnghtsapphire/notes-desk/blob/main/LEDGER.md"], ["one-thing-now CHANGELOG.md", "https://github.com/midnghtsapphire/one-thing-now/blob/main/CHANGELOG.md"]], "checked": "2026-12-29", "limits": "A git history check on Dec 29, 2026 found two one-line edits (one ledger, one changelog). The rest of the history only adds lines."},
-    {"id": "no-secrets-scan", "group": "practice", "name": "No Secrets Found in Repo Scan", "short": "gitleaks: 0 findings", "basis": "Automated check", "criterion": "gitleaks 8.21.2 scanned the full git history of every listed contest repo and reported 0 findings.", "scope": "The nine contest repos listed on this page", "evidence": [["Scan record", "Library/evidence/gitleaks-scan-2026-12-29.md"]], "checked": "2026-12-29", "limits": "A pattern-based scan. It lowers risk but cannot prove that no secret exists. It is not a third-party security audit."},
-    {"id": "local-first", "group": "practice", "name": "Runs Locally", "short": "Local setup documented", "basis": "Public record", "criterion": "Each listed project's README gives steps to run it on your own computer.", "scope": "Notes Desk, MindMappr Remembers, ClearLine, Hearth, See For Me", "evidence": [["Notes Desk README", "https://github.com/midnghtsapphire/notes-desk#readme"], ["ClearLine README", "https://github.com/midnghtsapphire/clearline-intake#readme"], ["Hearth README", "https://github.com/midnghtsapphire/hearth-open-studio#readme"]], "checked": "2026-12-29", "limits": "Some features call an outside AI model or service when you choose to use one."},
-    {"id": "orcid-researcher", "group": "record", "name": "ORCID Researcher Record", "short": "ORCID 0009-0004-9108-3995", "basis": "Public record", "criterion": "The public ORCID record 0009-0004-9108-3995 resolves, and 44 public Zenodo records list the author name Walter-Evans with this ORCID.", "scope": "Audrey Walter-Evans", "evidence": [["ORCID record", "https://orcid.org/0009-0004-9108-3995"], ["Zenodo search for Walter-Evans", "https://zenodo.org/search?q=%22Walter-Evans%22"]], "checked": "2026-12-29", "limits": "An identifier and a publication record. It is not an endorsement by ORCID or Zenodo."},
-    {"id": "colorado-corporation", "group": "record", "name": "Colorado Corporation", "short": "Freedom Angel Corp", "basis": "Self-attested", "criterion": "Freedom Angel Corp is a Colorado corporation, Colorado SOS ID 20211011774.", "scope": "Freedom Angel Corp", "evidence": [["Colorado Secretary of State business search", "https://www.sos.state.co.us/biz/BusinessEntityCriteriaExt.do"]], "checked": "2026-12-29", "limits": "Search the SOS site by ID 20211011774 to confirm. The state site could not be read automatically on Dec 29, 2026."},
-    {"id": "native-hawaiian-family", "group": "identity", "name": "Native Hawaiian Family Heritage", "short": "Self-described", "basis": "Self-described", "criterion": "The founder's family is Native Hawaiian through her grandfather.", "scope": "Founder, personal statement", "evidence": [], "checked": "2026-12-29", "limits": "A personal statement about family heritage. It is not a certification and says nothing about product quality."},
-    {"id": "disabled-founder", "group": "identity", "name": "Disabled Founder", "short": "Self-described", "basis": "Self-described", "criterion": "The founder describes herself as disabled.", "scope": "Founder, personal statement", "evidence": [], "checked": "2026-12-29", "limits": "A personal statement. It is not a certification and says nothing about product quality."}
+    {
+      "id": "open-source-licenses",
+      "group": "practice",
+      "name": "Open Source Licenses",
+      "short": "MIT / Apache-2.0 / CC BY 4.0",
+      "basis": "Public record",
+      "criterion": "Every listed contest repo has a LICENSE file at its root. Seven use MIT, See For Me uses Apache-2.0, and Linear A Universal Tester uses CC BY 4.0.",
+      "scope": "The nine contest repos listed on this page",
+      "evidence": [
+        [
+          "notes-desk LICENSE (MIT)",
+          "https://github.com/midnghtsapphire/notes-desk/blob/main/LICENSE"
+        ],
+        [
+          "see-for-me LICENSE (Apache-2.0)",
+          "https://github.com/midnghtsapphire/see-for-me/blob/main/LICENSE"
+        ],
+        [
+          "linear-a-universal-tester LICENSE (CC BY 4.0)",
+          "https://github.com/midnghtsapphire/linear-a-universal-tester/blob/main/LICENSE"
+        ]
+      ],
+      "checked": "2026-12-29",
+      "limits": "Shows that license files are published. It is not a legal review."
+    },
+    {
+      "id": "wcag-aaa-automated-checks",
+      "group": "practice",
+      "name": "WCAG AAA Automated Checks",
+      "short": "0 violations (automated)",
+      "basis": "Automated check",
+      "criterion": "axe-core 4.14.1 found 0 violations of WCAG 2.x A, AA and AAA rules in nine states of the page, and pa11y 10.0.0 at WCAG2AAA found 0 errors and 0 warnings. 24 of 24 scripted browser checks passed.",
+      "scope": "Linear A Universal Tester demo only",
+      "evidence": [
+        [
+          "Accessibility report",
+          "https://github.com/midnghtsapphire/linear-a-universal-tester/blob/main/Library/accessibility/ACCESSIBILITY_REPORT.md"
+        ],
+        [
+          "Live demo",
+          "https://midnghtsapphire.github.io/linear-a-universal-tester/"
+        ]
+      ],
+      "checked": "2026-12-28",
+      "limits": "Automated checks only. Testing with screen readers, Braille displays, switch devices and disabled users has not been done. This is not a WCAG conformance certification."
+    },
+    {
+      "id": "neurodivergent-friendly-design",
+      "group": "practice",
+      "name": "Neurodivergent-Friendly Design",
+      "short": "Self-attested",
+      "basis": "Self-attested",
+      "criterion": "The project states a design for busy, ADHD and neurodivergent minds: one step at a time, white background with dark text, text size, calm or high-contrast colors, wide spacing, reduced motion and focus mode.",
+      "scope": "One Thing Now",
+      "evidence": [
+        [
+          "One Thing Now README, accessibility section",
+          "https://github.com/midnghtsapphire/one-thing-now#readme"
+        ]
+      ],
+      "checked": "2026-12-29",
+      "limits": "A stated design goal by the maker. No outside review."
+    },
+    {
+      "id": "ledger-and-changelog",
+      "group": "practice",
+      "name": "Ledger and Changelog in Every Repo",
+      "short": "9 of 9 repos",
+      "basis": "Public record",
+      "criterion": "Every listed contest repo has LEDGER.md and CHANGELOG.md at its root, and each change is recorded there.",
+      "scope": "The nine contest repos listed on this page",
+      "evidence": [
+        [
+          "notes-desk LEDGER.md",
+          "https://github.com/midnghtsapphire/notes-desk/blob/main/LEDGER.md"
+        ],
+        [
+          "one-thing-now CHANGELOG.md",
+          "https://github.com/midnghtsapphire/one-thing-now/blob/main/CHANGELOG.md"
+        ]
+      ],
+      "checked": "2026-12-29",
+      "limits": "A git history check on Dec 29, 2026 found two one-line edits (one ledger, one changelog). The rest of the history only adds lines."
+    },
+    {
+      "id": "no-secrets-scan",
+      "group": "practice",
+      "name": "No Secrets Found in Repo Scan",
+      "short": "gitleaks: 0 findings",
+      "basis": "Automated check",
+      "criterion": "gitleaks 8.21.2 scanned the full git history of every listed contest repo and reported 0 findings.",
+      "scope": "The nine contest repos listed on this page",
+      "evidence": [
+        [
+          "Scan record",
+          "Library/evidence/gitleaks-scan-2026-12-29.md"
+        ]
+      ],
+      "checked": "2026-12-29",
+      "limits": "A pattern-based scan. It lowers risk but cannot prove that no secret exists. It is not a third-party security audit."
+    },
+    {
+      "id": "local-first",
+      "group": "practice",
+      "name": "Runs Locally",
+      "short": "Local setup documented",
+      "basis": "Public record",
+      "criterion": "Each listed project's README gives steps to run it on your own computer.",
+      "scope": "Notes Desk, MindMappr Remembers, ClearLine, Hearth, See For Me",
+      "evidence": [
+        [
+          "Notes Desk README",
+          "https://github.com/midnghtsapphire/notes-desk#readme"
+        ],
+        [
+          "ClearLine README",
+          "https://github.com/midnghtsapphire/clearline-intake#readme"
+        ],
+        [
+          "Hearth README",
+          "https://github.com/midnghtsapphire/hearth-open-studio#readme"
+        ]
+      ],
+      "checked": "2026-12-29",
+      "limits": "Some features call an outside AI model or service when you choose to use one."
+    },
+    {
+      "id": "orcid-researcher",
+      "group": "record",
+      "name": "ORCID Researcher Record",
+      "short": "ORCID 0009-0004-9108-3995",
+      "basis": "Public record",
+      "criterion": "The public ORCID record 0009-0004-9108-3995 resolves, and 44 public Zenodo records list the author name Walter-Evans with this ORCID.",
+      "scope": "Audrey Walter-Evans",
+      "evidence": [
+        [
+          "ORCID record",
+          "https://orcid.org/0009-0004-9108-3995"
+        ],
+        [
+          "Zenodo search for Walter-Evans",
+          "https://zenodo.org/search?q=%22Walter-Evans%22"
+        ]
+      ],
+      "checked": "2026-12-29",
+      "limits": "An identifier and a publication record. It is not an endorsement by ORCID or Zenodo."
+    },
+    {
+      "id": "colorado-corporation",
+      "group": "record",
+      "name": "Colorado Corporation",
+      "short": "Freedom Angel Corp",
+      "basis": "Self-attested",
+      "criterion": "Freedom Angel Corp is a Colorado corporation, Colorado SOS ID 20211011774.",
+      "scope": "Freedom Angel Corp",
+      "evidence": [
+        [
+          "Colorado Secretary of State business search",
+          "https://www.sos.state.co.us/biz/BusinessEntityCriteriaExt.do"
+        ]
+      ],
+      "checked": "2026-12-29",
+      "limits": "Search the SOS site by ID 20211011774 to confirm. The state site could not be read automatically on Dec 29, 2026."
+    },
+    {
+      "id": "native-hawaiian-family",
+      "group": "identity",
+      "name": "Native Hawaiian Family Heritage",
+      "short": "Self-described",
+      "basis": "Self-described",
+      "criterion": "The founder's family is Native Hawaiian through her grandfather.",
+      "scope": "Founder, personal statement",
+      "evidence": [],
+      "checked": "2026-12-29",
+      "limits": "A personal statement about family heritage. It is not a certification and says nothing about product quality."
+    },
+    {
+      "id": "disabled-founder",
+      "group": "identity",
+      "name": "Disabled Founder",
+      "short": "Self-described",
+      "basis": "Self-described",
+      "criterion": "The founder describes herself as disabled.",
+      "scope": "Founder, personal statement",
+      "evidence": [],
+      "checked": "2026-12-29",
+      "limits": "A personal statement. It is not a certification and says nothing about product quality."
+    }
   ]
 }

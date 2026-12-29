@@ -16,21 +16,21 @@ shields.io:
 
 Local SVG:
 
-[![Vesuvius Challenge, December 2026 Monthly Progress Prize: in progress, Dec 28, 2026](https://raw.githubusercontent.com/midnghtsapphire/badges/main/badges/shields/contest-vesuvius-monthly-progress.svg)](https://github.com/midnghtsapphire/vesuvius-surface-snap)
+[![Vesuvius Challenge, December 2026 Monthly Progress Prize: submitted, Dec 28, 2026](https://raw.githubusercontent.com/midnghtsapphire/badges/main/badges/shields/contest-vesuvius-monthly-progress.svg)](https://github.com/midnghtsapphire/vesuvius-surface-snap)
 
 shields.io:
 
-[![Vesuvius Challenge, December 2026 Monthly Progress Prize: in progress, Dec 28, 2026](https://img.shields.io/badge/Vesuvius_Challenge,_December_2026_Monthly_Progress_Prize-in_progress,_Dec_28,_2026-fff1c2?style=flat&labelColor=f6f6f6)](https://github.com/midnghtsapphire/vesuvius-surface-snap)
+[![Vesuvius Challenge, December 2026 Monthly Progress Prize: submitted, Dec 28, 2026](https://img.shields.io/badge/Vesuvius_Challenge,_December_2026_Monthly_Progress_Prize-submitted,_Dec_28,_2026-d9f2e3?style=flat&labelColor=f6f6f6)](https://github.com/midnghtsapphire/vesuvius-surface-snap)
 
 ## Vesuvius Challenge, 3D Ink Detection Prize
 
 Local SVG:
 
-[![Vesuvius Challenge, 3D Ink Detection Prize: in progress, Dec 28, 2026](https://raw.githubusercontent.com/midnghtsapphire/badges/main/badges/shields/contest-vesuvius-3d-ink.svg)](https://github.com/midnghtsapphire/vesuvius-3d-ink)
+[![Vesuvius Challenge, 3D Ink Detection Prize: submitted, Dec 29, 2026](https://raw.githubusercontent.com/midnghtsapphire/badges/main/badges/shields/contest-vesuvius-3d-ink.svg)](https://github.com/midnghtsapphire/vesuvius-3d-ink)
 
 shields.io:
 
-[![Vesuvius Challenge, 3D Ink Detection Prize: in progress, Dec 28, 2026](https://img.shields.io/badge/Vesuvius_Challenge,_3D_Ink_Detection_Prize-in_progress,_Dec_28,_2026-fff1c2?style=flat&labelColor=f6f6f6)](https://github.com/midnghtsapphire/vesuvius-3d-ink)
+[![Vesuvius Challenge, 3D Ink Detection Prize: submitted, Dec 29, 2026](https://img.shields.io/badge/Vesuvius_Challenge,_3D_Ink_Detection_Prize-submitted,_Dec_29,_2026-d9f2e3?style=flat&labelColor=f6f6f6)](https://github.com/midnghtsapphire/vesuvius-3d-ink)
 
 ## Open Agentic Web Challenge
 
