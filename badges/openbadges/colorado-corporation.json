@@ -1,0 +1,46 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2",
+    "https://purl.imsglobal.org/spec/ob/v3p0/context-3.0.3.json"
+  ],
+  "id": "https://github.com/midnghtsapphire/badges/blob/main/badges/openbadges/colorado-corporation.json",
+  "type": [
+    "VerifiableCredential",
+    "OpenBadgeCredential"
+  ],
+  "name": "Colorado Corporation",
+  "issuer": {
+    "id": "https://github.com/midnghtsapphire",
+    "type": [
+      "Profile"
+    ],
+    "name": "Freedom Angel Corp (self-issued)"
+  },
+  "validFrom": "2026-12-29T00:00:00-07:00",
+  "credentialSubject": {
+    "type": [
+      "AchievementSubject"
+    ],
+    "achievement": {
+      "id": "https://github.com/midnghtsapphire/badges#colorado-corporation",
+      "type": [
+        "Achievement"
+      ],
+      "name": "Colorado Corporation",
+      "description": "Freedom Angel Corp is a Colorado corporation, Colorado SOS ID 20211011774.",
+      "criteria": {
+        "narrative": "Freedom Angel Corp is a Colorado corporation, Colorado SOS ID 20211011774. Scope: Freedom Angel Corp. Limits: Search the SOS site by ID 20211011774 to confirm. The state site could not be read automatically on Dec 29, 2026."
+      }
+    }
+  },
+  "evidence": [
+    {
+      "id": "https://www.sos.state.co.us/biz/BusinessEntityCriteriaExt.do",
+      "type": [
+        "Evidence"
+      ],
+      "name": "Colorado Secretary of State business search"
+    }
+  ],
+  "_note": "Unsigned, self-issued display stub (Self-attested). No proof is attached, so this is not a verifiable credential."
+}

@@ -1,0 +1,53 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2",
+    "https://purl.imsglobal.org/spec/ob/v3p0/context-3.0.3.json"
+  ],
+  "id": "https://github.com/midnghtsapphire/badges/blob/main/badges/openbadges/orcid-researcher.json",
+  "type": [
+    "VerifiableCredential",
+    "OpenBadgeCredential"
+  ],
+  "name": "ORCID Researcher Record",
+  "issuer": {
+    "id": "https://github.com/midnghtsapphire",
+    "type": [
+      "Profile"
+    ],
+    "name": "Freedom Angel Corp (self-issued)"
+  },
+  "validFrom": "2026-12-29T00:00:00-07:00",
+  "credentialSubject": {
+    "type": [
+      "AchievementSubject"
+    ],
+    "achievement": {
+      "id": "https://github.com/midnghtsapphire/badges#orcid-researcher",
+      "type": [
+        "Achievement"
+      ],
+      "name": "ORCID Researcher Record",
+      "description": "The public ORCID record 0009-0004-9108-3995 resolves, and 44 public Zenodo records list the author name Walter-Evans with this ORCID.",
+      "criteria": {
+        "narrative": "The public ORCID record 0009-0004-9108-3995 resolves, and 44 public Zenodo records list the author name Walter-Evans with this ORCID. Scope: Audrey Walter-Evans. Limits: An identifier and a publication record. It is not an endorsement by ORCID or Zenodo."
+      }
+    }
+  },
+  "evidence": [
+    {
+      "id": "https://orcid.org/0009-0004-9108-3995",
+      "type": [
+        "Evidence"
+      ],
+      "name": "ORCID record"
+    },
+    {
+      "id": "https://zenodo.org/search?q=%22Walter-Evans%22",
+      "type": [
+        "Evidence"
+      ],
+      "name": "Zenodo search for Walter-Evans"
+    }
+  ],
+  "_note": "Unsigned, self-issued display stub (Public record). No proof is attached, so this is not a verifiable credential."
+}

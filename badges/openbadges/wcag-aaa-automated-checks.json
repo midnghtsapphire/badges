@@ -1,0 +1,53 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2",
+    "https://purl.imsglobal.org/spec/ob/v3p0/context-3.0.3.json"
+  ],
+  "id": "https://github.com/midnghtsapphire/badges/blob/main/badges/openbadges/wcag-aaa-automated-checks.json",
+  "type": [
+    "VerifiableCredential",
+    "OpenBadgeCredential"
+  ],
+  "name": "WCAG AAA Automated Checks",
+  "issuer": {
+    "id": "https://github.com/midnghtsapphire",
+    "type": [
+      "Profile"
+    ],
+    "name": "Freedom Angel Corp (self-issued)"
+  },
+  "validFrom": "2026-12-28T00:00:00-07:00",
+  "credentialSubject": {
+    "type": [
+      "AchievementSubject"
+    ],
+    "achievement": {
+      "id": "https://github.com/midnghtsapphire/badges#wcag-aaa-automated-checks",
+      "type": [
+        "Achievement"
+      ],
+      "name": "WCAG AAA Automated Checks",
+      "description": "axe-core 4.14.1 found 0 violations of WCAG 2.x A, AA and AAA rules in nine states of the page, and pa11y 10.0.0 at WCAG2AAA found 0 errors and 0 warnings. 24 of 24 scripted browser checks passed.",
+      "criteria": {
+        "narrative": "axe-core 4.14.1 found 0 violations of WCAG 2.x A, AA and AAA rules in nine states of the page, and pa11y 10.0.0 at WCAG2AAA found 0 errors and 0 warnings. 24 of 24 scripted browser checks passed. Scope: Linear A Universal Tester demo only. Limits: Automated checks only. Testing with screen readers, Braille displays, switch devices and disabled users has not been done. This is not a WCAG conformance certification."
+      }
+    }
+  },
+  "evidence": [
+    {
+      "id": "https://github.com/midnghtsapphire/linear-a-universal-tester/blob/main/Library/accessibility/ACCESSIBILITY_REPORT.md",
+      "type": [
+        "Evidence"
+      ],
+      "name": "Accessibility report"
+    },
+    {
+      "id": "https://midnghtsapphire.github.io/linear-a-universal-tester/",
+      "type": [
+        "Evidence"
+      ],
+      "name": "Live demo"
+    }
+  ],
+  "_note": "Unsigned, self-issued display stub (Automated check). No proof is attached, so this is not a verifiable credential."
+}

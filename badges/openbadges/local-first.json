@@ -1,0 +1,60 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2",
+    "https://purl.imsglobal.org/spec/ob/v3p0/context-3.0.3.json"
+  ],
+  "id": "https://github.com/midnghtsapphire/badges/blob/main/badges/openbadges/local-first.json",
+  "type": [
+    "VerifiableCredential",
+    "OpenBadgeCredential"
+  ],
+  "name": "Runs Locally",
+  "issuer": {
+    "id": "https://github.com/midnghtsapphire",
+    "type": [
+      "Profile"
+    ],
+    "name": "Freedom Angel Corp (self-issued)"
+  },
+  "validFrom": "2026-12-29T00:00:00-07:00",
+  "credentialSubject": {
+    "type": [
+      "AchievementSubject"
+    ],
+    "achievement": {
+      "id": "https://github.com/midnghtsapphire/badges#local-first",
+      "type": [
+        "Achievement"
+      ],
+      "name": "Runs Locally",
+      "description": "Each listed project's README gives steps to run it on your own computer.",
+      "criteria": {
+        "narrative": "Each listed project's README gives steps to run it on your own computer. Scope: Notes Desk, MindMappr Remembers, ClearLine, Hearth, See For Me. Limits: Some features call an outside AI model or service when you choose to use one."
+      }
+    }
+  },
+  "evidence": [
+    {
+      "id": "https://github.com/midnghtsapphire/notes-desk#readme",
+      "type": [
+        "Evidence"
+      ],
+      "name": "Notes Desk README"
+    },
+    {
+      "id": "https://github.com/midnghtsapphire/clearline-intake#readme",
+      "type": [
+        "Evidence"
+      ],
+      "name": "ClearLine README"
+    },
+    {
+      "id": "https://github.com/midnghtsapphire/hearth-open-studio#readme",
+      "type": [
+        "Evidence"
+      ],
+      "name": "Hearth README"
+    }
+  ],
+  "_note": "Unsigned, self-issued display stub (Public record). No proof is attached, so this is not a verifiable credential."
+}

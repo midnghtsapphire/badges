@@ -1,0 +1,53 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2",
+    "https://purl.imsglobal.org/spec/ob/v3p0/context-3.0.3.json"
+  ],
+  "id": "https://github.com/midnghtsapphire/badges/blob/main/badges/openbadges/ledger-and-changelog.json",
+  "type": [
+    "VerifiableCredential",
+    "OpenBadgeCredential"
+  ],
+  "name": "Ledger and Changelog in Every Repo",
+  "issuer": {
+    "id": "https://github.com/midnghtsapphire",
+    "type": [
+      "Profile"
+    ],
+    "name": "Freedom Angel Corp (self-issued)"
+  },
+  "validFrom": "2026-12-29T00:00:00-07:00",
+  "credentialSubject": {
+    "type": [
+      "AchievementSubject"
+    ],
+    "achievement": {
+      "id": "https://github.com/midnghtsapphire/badges#ledger-and-changelog",
+      "type": [
+        "Achievement"
+      ],
+      "name": "Ledger and Changelog in Every Repo",
+      "description": "Every listed contest repo has LEDGER.md and CHANGELOG.md at its root, and each change is recorded there.",
+      "criteria": {
+        "narrative": "Every listed contest repo has LEDGER.md and CHANGELOG.md at its root, and each change is recorded there. Scope: The nine contest repos listed on this page. Limits: A git history check on Dec 29, 2026 found two one-line edits (one ledger, one changelog). The rest of the history only adds lines."
+      }
+    }
+  },
+  "evidence": [
+    {
+      "id": "https://github.com/midnghtsapphire/notes-desk/blob/main/LEDGER.md",
+      "type": [
+        "Evidence"
+      ],
+      "name": "notes-desk LEDGER.md"
+    },
+    {
+      "id": "https://github.com/midnghtsapphire/one-thing-now/blob/main/CHANGELOG.md",
+      "type": [
+        "Evidence"
+      ],
+      "name": "one-thing-now CHANGELOG.md"
+    }
+  ],
+  "_note": "Unsigned, self-issued display stub (Public record). No proof is attached, so this is not a verifiable credential."
+}

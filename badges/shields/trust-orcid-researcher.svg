@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="282" height="22" viewBox="0 0 282 22" role="img" aria-label="ORCID Researcher Record: public record">
+<title>ORCID Researcher Record: public record</title>
+<rect x="0.75" y="0.75" width="280.5" height="20.5" rx="3" fill="#f6f6f6" stroke="#1a1a1a" stroke-width="1.5"/>
+<path d="M177 1.5v19" stroke="#1a1a1a" stroke-width="1.5"/>
+<rect x="178" y="1.5" width="102.5" height="19" fill="#dcecff"/>
+<g font-family="Verdana, DejaVu Sans, sans-serif" font-size="11.5" fill="#1a1a1a" text-anchor="middle">
+<text x="88.5" y="15">ORCID Researcher Record</text>
+<text x="229.5" y="15" font-weight="bold">public record</text>
+</g>
+</svg>

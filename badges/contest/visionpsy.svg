@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="214" viewBox="0 0 360 214" role="img" aria-labelledby="t d">
+<title id="t">VisionPsy Hackathon: Build Agents That See: upcoming</title>
+<desc id="d">Contest entry badge. Entry: See For Me: a low-vision reading assistant on QVAC VisionPsy2. Status: upcoming. Repo published Dec 28, 2026. Submissions open Jan 11, 2027, 5:00 AM MT and close Jan 17, 2027, 9:00 AM MT.</desc>
+<rect x="2" y="2" width="356" height="210" rx="14" fill="#ffffff" stroke="#1a1a1a" stroke-width="3"/>
+<g transform="translate(16,16) scale(1.25)" fill="none" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="7" width="26" height="23" rx="2"/><path d="M5 14h26"/><path d="M12 3v7M24 3v7"/></g>
+<text x="74" y="34" font-family="Verdana, DejaVu Sans, sans-serif" font-size="17" font-weight="bold" fill="#1a1a1a">VisionPsy Hackathon:</text>
+<text x="74" y="56" font-family="Verdana, DejaVu Sans, sans-serif" font-size="17" font-weight="bold" fill="#1a1a1a">Build Agents That See</text>
+<text x="18" y="88" font-family="Verdana, DejaVu Sans, sans-serif" font-size="13" fill="#222222">See For Me: a low-vision reading assistant</text>
+<text x="18" y="105" font-family="Verdana, DejaVu Sans, sans-serif" font-size="13" fill="#222222">on QVAC VisionPsy2</text>
+<rect x="18" y="148" width="150" height="30" rx="15" fill="#dcecff" stroke="#1a1a1a" stroke-width="2.5"/>
+<circle cx="36" cy="163" r="7" fill="#ffffff" stroke="#1a1a1a" stroke-width="2.5"/>
+<text x="52" y="168" font-family="Verdana, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" fill="#1a1a1a">Upcoming</text>
+<text x="18" y="200" font-family="Verdana, DejaVu Sans, sans-serif" font-size="12.5" fill="#222222">Repo published: Dec 28, 2026</text>
+</svg>

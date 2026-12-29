@@ -1,0 +1,37 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2",
+    "https://purl.imsglobal.org/spec/ob/v3p0/context-3.0.3.json"
+  ],
+  "id": "https://github.com/midnghtsapphire/badges/blob/main/badges/openbadges/disabled-founder.json",
+  "type": [
+    "VerifiableCredential",
+    "OpenBadgeCredential"
+  ],
+  "name": "Disabled Founder",
+  "issuer": {
+    "id": "https://github.com/midnghtsapphire",
+    "type": [
+      "Profile"
+    ],
+    "name": "Freedom Angel Corp (self-issued)"
+  },
+  "validFrom": "2026-12-29T00:00:00-07:00",
+  "credentialSubject": {
+    "type": [
+      "AchievementSubject"
+    ],
+    "achievement": {
+      "id": "https://github.com/midnghtsapphire/badges#disabled-founder",
+      "type": [
+        "Achievement"
+      ],
+      "name": "Disabled Founder",
+      "description": "The founder describes herself as disabled.",
+      "criteria": {
+        "narrative": "The founder describes herself as disabled. Scope: Founder, personal statement. Limits: A personal statement. It is not a certification and says nothing about product quality."
+      }
+    }
+  },
+  "_note": "Unsigned, self-issued display stub (Self-described). No proof is attached, so this is not a verifiable credential."
+}

@@ -1,0 +1,46 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2",
+    "https://purl.imsglobal.org/spec/ob/v3p0/context-3.0.3.json"
+  ],
+  "id": "https://github.com/midnghtsapphire/badges/blob/main/badges/openbadges/neurodivergent-friendly-design.json",
+  "type": [
+    "VerifiableCredential",
+    "OpenBadgeCredential"
+  ],
+  "name": "Neurodivergent-Friendly Design",
+  "issuer": {
+    "id": "https://github.com/midnghtsapphire",
+    "type": [
+      "Profile"
+    ],
+    "name": "Freedom Angel Corp (self-issued)"
+  },
+  "validFrom": "2026-12-29T00:00:00-07:00",
+  "credentialSubject": {
+    "type": [
+      "AchievementSubject"
+    ],
+    "achievement": {
+      "id": "https://github.com/midnghtsapphire/badges#neurodivergent-friendly-design",
+      "type": [
+        "Achievement"
+      ],
+      "name": "Neurodivergent-Friendly Design",
+      "description": "The project states a design for busy, ADHD and neurodivergent minds: one step at a time, white background with dark text, text size, calm or high-contrast colors, wide spacing, reduced motion and focus mode.",
+      "criteria": {
+        "narrative": "The project states a design for busy, ADHD and neurodivergent minds: one step at a time, white background with dark text, text size, calm or high-contrast colors, wide spacing, reduced motion and focus mode. Scope: One Thing Now. Limits: A stated design goal by the maker. No outside review."
+      }
+    }
+  },
+  "evidence": [
+    {
+      "id": "https://github.com/midnghtsapphire/one-thing-now#readme",
+      "type": [
+        "Evidence"
+      ],
+      "name": "One Thing Now README, accessibility section"
+    }
+  ],
+  "_note": "Unsigned, self-issued display stub (Self-attested). No proof is attached, so this is not a verifiable credential."
+}

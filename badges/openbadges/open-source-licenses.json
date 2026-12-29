@@ -1,0 +1,60 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2",
+    "https://purl.imsglobal.org/spec/ob/v3p0/context-3.0.3.json"
+  ],
+  "id": "https://github.com/midnghtsapphire/badges/blob/main/badges/openbadges/open-source-licenses.json",
+  "type": [
+    "VerifiableCredential",
+    "OpenBadgeCredential"
+  ],
+  "name": "Open Source Licenses",
+  "issuer": {
+    "id": "https://github.com/midnghtsapphire",
+    "type": [
+      "Profile"
+    ],
+    "name": "Freedom Angel Corp (self-issued)"
+  },
+  "validFrom": "2026-12-29T00:00:00-07:00",
+  "credentialSubject": {
+    "type": [
+      "AchievementSubject"
+    ],
+    "achievement": {
+      "id": "https://github.com/midnghtsapphire/badges#open-source-licenses",
+      "type": [
+        "Achievement"
+      ],
+      "name": "Open Source Licenses",
+      "description": "Every listed contest repo has a LICENSE file at its root. Seven use MIT, See For Me uses Apache-2.0, and Linear A Universal Tester uses CC BY 4.0.",
+      "criteria": {
+        "narrative": "Every listed contest repo has a LICENSE file at its root. Seven use MIT, See For Me uses Apache-2.0, and Linear A Universal Tester uses CC BY 4.0. Scope: The nine contest repos listed on this page. Limits: Shows that license files are published. It is not a legal review."
+      }
+    }
+  },
+  "evidence": [
+    {
+      "id": "https://github.com/midnghtsapphire/notes-desk/blob/main/LICENSE",
+      "type": [
+        "Evidence"
+      ],
+      "name": "notes-desk LICENSE (MIT)"
+    },
+    {
+      "id": "https://github.com/midnghtsapphire/see-for-me/blob/main/LICENSE",
+      "type": [
+        "Evidence"
+      ],
+      "name": "see-for-me LICENSE (Apache-2.0)"
+    },
+    {
+      "id": "https://github.com/midnghtsapphire/linear-a-universal-tester/blob/main/LICENSE",
+      "type": [
+        "Evidence"
+      ],
+      "name": "linear-a-universal-tester LICENSE (CC BY 4.0)"
+    }
+  ],
+  "_note": "Unsigned, self-issued display stub (Public record). No proof is attached, so this is not a verifiable credential."
+}

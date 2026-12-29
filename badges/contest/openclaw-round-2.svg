@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="214" viewBox="0 0 360 214" role="img" aria-labelledby="t d">
+<title id="t">OpenClaw Challenge, Round 2: submitted</title>
+<desc id="d">Contest entry badge. Entry: MindMappr: an OpenClaw agent that answers from your own notes. Status: submitted. Submitted Dec 20, 2026. Round 2 closed Dec 24, 2026, 12:59 AM MT.</desc>
+<rect x="2" y="2" width="356" height="210" rx="14" fill="#ffffff" stroke="#1a1a1a" stroke-width="3"/>
+<g transform="translate(16,16) scale(1.25)" fill="none" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h14l6 6v20H8z"/><path d="M22 3v6h6"/><path d="M12 19l4 4 8-9"/></g>
+<text x="74" y="34" font-family="Verdana, DejaVu Sans, sans-serif" font-size="17" font-weight="bold" fill="#1a1a1a">OpenClaw Challenge,</text>
+<text x="74" y="56" font-family="Verdana, DejaVu Sans, sans-serif" font-size="17" font-weight="bold" fill="#1a1a1a">Round 2</text>
+<text x="18" y="88" font-family="Verdana, DejaVu Sans, sans-serif" font-size="13" fill="#222222">MindMappr: an OpenClaw agent that answers</text>
+<text x="18" y="105" font-family="Verdana, DejaVu Sans, sans-serif" font-size="13" fill="#222222">from your own notes</text>
+<rect x="18" y="148" width="150" height="30" rx="15" fill="#d9f2e3" stroke="#1a1a1a" stroke-width="2.5"/>
+<circle cx="36" cy="163" r="7" fill="#1a1a1a"/>
+<text x="52" y="168" font-family="Verdana, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" fill="#1a1a1a">Submitted</text>
+<text x="18" y="200" font-family="Verdana, DejaVu Sans, sans-serif" font-size="12.5" fill="#222222">Submitted: Dec 20, 2026</text>
+</svg>

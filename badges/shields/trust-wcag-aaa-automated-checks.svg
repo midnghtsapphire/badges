@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="312" height="22" viewBox="0 0 312 22" role="img" aria-label="WCAG AAA Automated Checks: automated check">
+<title>WCAG AAA Automated Checks: automated check</title>
+<rect x="0.75" y="0.75" width="310.5" height="20.5" rx="3" fill="#f6f6f6" stroke="#1a1a1a" stroke-width="1.5"/>
+<path d="M192 1.5v19" stroke="#1a1a1a" stroke-width="1.5"/>
+<rect x="193" y="1.5" width="117.5" height="19" fill="#e6f4ea"/>
+<g font-family="Verdana, DejaVu Sans, sans-serif" font-size="11.5" fill="#1a1a1a" text-anchor="middle">
+<text x="96.0" y="15">WCAG AAA Automated Checks</text>
+<text x="252.0" y="15" font-weight="bold">automated check</text>
+</g>
+</svg>
